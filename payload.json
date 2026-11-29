@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-11-28.png",
-  "caption": "Ready to test your trigonometry skills? Today we are using basic trig ratios to find an unknown side length in a right-angled triangle.\n\nTry it in the comments! Solution pinned below. #Trigonometry #IGCSEMaths #BeyondTheEquation",
-  "solution": "Answer: 6.88 cm\n\n1. Identify the given information: Hypotenuse (AC) = 12 cm, Angle A = 35 degrees, and Opposite side = BC.\n2. Use the sine ratio: sin(angle) = Opposite / Hypotenuse.\n3. Substitute the values: sin(35 degrees) = BC / 12.\n4. Rearrange to solve for BC: BC = 12 * sin(35 degrees).\n5. Calculate: BC = 12 * 0.573576... = 6.8829 cm.\n6. Round to 3 significant figures: BC = 6.88 cm."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-11-29.png",
+  "caption": "Hey mathematicians! Today we are tackling non-right-angled triangles using the Cosine Rule. Can you solve for the missing side?\nTry it in the comments! Solution pinned below.\n#IGCSEMaths #OLevel #BeyondTheEquation",
+  "solution": "Answer: 9.85 cm\n\n1. Use the Cosine Rule: BC^2 = AB^2 + AC^2 - 2(AB)(AC)cos(BAC).\n2. Substitute the values: BC^2 = 8^2 + 11^2 - 2(8)(11)cos(60 degrees).\n3. Calculate: BC^2 = 64 + 121 - 176(0.5) = 185 - 88 = 97.\n4. Take the square root: BC = sqrt(97) = 9.85 cm (to 3 s.f.)."
 }
