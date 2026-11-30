@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-11-29.png",
-  "caption": "Hey mathematicians! Today we are tackling non-right-angled triangles using the Cosine Rule. Can you solve for the missing side?\nTry it in the comments! Solution pinned below.\n#IGCSEMaths #OLevel #BeyondTheEquation",
-  "solution": "Answer: 9.85 cm\n\n1. Use the Cosine Rule: BC^2 = AB^2 + AC^2 - 2(AB)(AC)cos(BAC).\n2. Substitute the values: BC^2 = 8^2 + 11^2 - 2(8)(11)cos(60 degrees).\n3. Calculate: BC^2 = 64 + 121 - 176(0.5) = 185 - 88 = 97.\n4. Take the square root: BC = sqrt(97) = 9.85 cm (to 3 s.f.)."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-11-30.png",
+  "caption": "Ready to test your geometry skills? Today's challenge covers a fundamental circle theorem every IGCSE student must master!\n\nTry it in the comments! Solution pinned below.\n#Maths #IGCSE #CircleTheorems",
+  "solution": "Answer: 52 degrees\n\n1. Angle ADC = 90 degrees because the angle in a semicircle is a right angle.\n2. The angles in triangle ACD sum to 180 degrees.\n3. Angle CAD = 180 - 90 - 38 = 52 degrees."
 }

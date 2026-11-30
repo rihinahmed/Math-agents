@@ -53,5 +53,10 @@
     "date": "2026-11-29",
     "topic": "Sine and cosine rules",
     "problem": "In triangle ABC, AB = 8 cm, AC = 11 cm, and angle BAC = 60 degrees. Calculate the length of side BC. Give your answer correct to 3 significant figures."
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Circle theorems",
+    "problem": "Points A, B, and C lie on a circle with centre O. AC is a diameter. D is a point on the circumference such that angle ACD = 38 degrees. Calculate the size of angle CAD."
   }
 ]
