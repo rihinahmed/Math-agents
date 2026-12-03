@@ -63,5 +63,10 @@
     "date": "2026-12-01",
     "topic": "Area and volume",
     "problem": "A solid cylinder has radius 4 cm and height 10 cm. A cone with radius 4 cm and height 6 cm is removed from inside it. Calculate the volume of the remaining solid in terms of pi."
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Probability",
+    "problem": "A bag contains 5 red and 3 blue marbles. Two marbles are drawn at random without replacement. Find the probability that both marbles are of the same colour."
   }
 ]
