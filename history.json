@@ -68,5 +68,10 @@
     "date": "2026-12-03",
     "topic": "Probability",
     "problem": "A bag contains 5 red and 3 blue marbles. Two marbles are drawn at random without replacement. Find the probability that both marbles are of the same colour."
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Mean, median, mode and averages",
+    "problem": "Five integers have a mode of 6, a median of 8, and a mean of 9. If the range of the numbers is 10, find the value of the largest integer."
   }
 ]

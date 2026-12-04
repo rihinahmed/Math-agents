@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-03.png",
-  "caption": "Hey O Level and IGCSE students! Let's tackle probability without replacement using a handy tree diagram approach. Try it in the comments! Solution pinned below. #BeyondTheEquation #IGCSEMath #MathsRevision",
-  "solution": "Answer: 13/28\n\n1. Total marbles = 5 + 3 = 8.\n2. P(both red) = (5/8) * (4/7) = 20/56 = 5/14.\n3. P(both blue) = (3/8) * (2/7) = 6/56 = 3/28.\n4. Total probability = 5/14 + 3/28 = 10/28 + 3/28 = 13/28."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-04.png",
+  "caption": "Can you piece together the clues using mean, median, mode, and range? This classic exam-style puzzle tests how well you really know your averages!\n\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #Statistics",
+  "solution": "Answer: 16\n\n1. Write the 5 numbers in ascending order: a, b, c, d, e.\n2. The median is the middle value, so c = 8.\n3. The mode is 6 (less than the median), which must appear at least twice, so a = 6 and b = 6.\n4. The range is the difference between the largest and smallest values: e - a = 10 => e - 6 = 10, which gives e = 16.\n5. (Check) Sum = 5 * 9 = 45. Thus, d = 45 - (6 + 6 + 8 + 16) = 9, which satisfies 6 <= 6 <= 8 <= 9 <= 16.\nTherefore, the largest integer is 16."
 }
