@@ -73,5 +73,10 @@
     "date": "2026-12-04",
     "topic": "Mean, median, mode and averages",
     "problem": "Five integers have a mode of 6, a median of 8, and a mean of 9. If the range of the numbers is 10, find the value of the largest integer."
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Inequalities",
+    "problem": "Find all the integer values of x that satisfy the inequality: -3 <= 2x - 1 < 7"
   }
 ]

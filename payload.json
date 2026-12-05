@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-04.png",
-  "caption": "Can you piece together the clues using mean, median, mode, and range? This classic exam-style puzzle tests how well you really know your averages!\n\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #Statistics",
-  "solution": "Answer: 16\n\n1. Write the 5 numbers in ascending order: a, b, c, d, e.\n2. The median is the middle value, so c = 8.\n3. The mode is 6 (less than the median), which must appear at least twice, so a = 6 and b = 6.\n4. The range is the difference between the largest and smallest values: e - a = 10 => e - 6 = 10, which gives e = 16.\n5. (Check) Sum = 5 * 9 = 45. Thus, d = 45 - (6 + 6 + 8 + 16) = 9, which satisfies 6 <= 6 <= 8 <= 9 <= 16.\nTherefore, the largest integer is 16."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-05.png",
+  "caption": "Inequalities pop up in nearly every exam, especially questions asking for integer solutions! Don't let the double sign trip you up.\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #BeyondTheEquation",
+  "solution": "Answer: -1, 0, 1, 2, 3\n\n1) Add 1 to all three parts of the inequality:\n-3 + 1 <= 2x < 7 + 1\n-2 <= 2x < 8\n\n2) Divide all parts by 2:\n-1 <= x < 4\n\n3) Identify the integers in the range -1 <= x < 4 (including -1, excluding 4):\nx = -1, 0, 1, 2, 3"
 }
