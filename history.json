@@ -78,5 +78,10 @@
     "date": "2026-12-05",
     "topic": "Inequalities",
     "problem": "Find all the integer values of x that satisfy the inequality: -3 <= 2x - 1 < 7"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Functions and inverse functions",
+    "problem": "The function f is defined by f(x) = (3x + 1)/(x - 2) for x != 2. Find f^(-1)(x) and evaluate f^(-1)(5)."
   }
 ]
