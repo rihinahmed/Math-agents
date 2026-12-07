@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-06.png",
-  "caption": "Can you reverse a function like a pro? Today we are tackling inverse functions for IGCSE and O Level maths!\n\nTry it in the comments! Solution pinned below.\n#Maths #IGCSE #OLevel",
-  "solution": "Answer: f^(-1)(x) = (2x + 1)/(x - 3), f^(-1)(5) = 5.5\n\n1. Set y = (3x + 1)/(x - 2).\n2. Multiply both sides: y(x - 2) = 3x + 1 => yx - 2y = 3x + 1.\n3. Rearrange x terms to one side: yx - 3x = 2y + 1.\n4. Factorise: x(y - 3) = 2y + 1 => x = (2y + 1)/(y - 3).\n5. Replace y with x: f^(-1)(x) = (2x + 1)/(x - 3).\n6. Substitute x = 5: f^(-1)(5) = (2(5) + 1)/(5 - 3) = 11/2 = 5.5."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-07.png",
+  "caption": "Ready to test your coordinate geometry skills? \ud83d\udcc8 Mastering gradients and perpendicular lines is essential for top grades!\n\nTry it in the comments! Solution pinned below. #IGCSE #Maths #BeyondTheEquation",
+  "solution": "Answer: y = -0.5x + 3\n\n1) Calculate gradient of L: m1 = (7 - (-1)) / (6 - 2) = 8 / 4 = 2.\n2) Perpendicular gradient m2 = -1 / m1 = -0.5.\n3) Substitute (4, 1) into y = mx + c: 1 = -0.5(4) + c, so 1 = -2 + c, giving c = 3.\n4) The required line equation is y = -0.5x + 3."
 }
