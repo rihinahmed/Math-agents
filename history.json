@@ -88,5 +88,10 @@
     "date": "2026-12-07",
     "topic": "Straight line graphs and gradients",
     "problem": "Line L passes through points A(2, -1) and B(6, 7). Find the equation of the line perpendicular to L that passes through the point (4, 1). Give your answer in the form y = mx + c."
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Standard form",
+    "problem": "Calculate (4.2 * 10^7) / (6 * 10^(-3)). Give your answer in standard form."
   }
 ]

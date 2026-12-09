@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-07.png",
-  "caption": "Ready to test your coordinate geometry skills? \ud83d\udcc8 Mastering gradients and perpendicular lines is essential for top grades!\n\nTry it in the comments! Solution pinned below. #IGCSE #Maths #BeyondTheEquation",
-  "solution": "Answer: y = -0.5x + 3\n\n1) Calculate gradient of L: m1 = (7 - (-1)) / (6 - 2) = 8 / 4 = 2.\n2) Perpendicular gradient m2 = -1 / m1 = -0.5.\n3) Substitute (4, 1) into y = mx + c: 1 = -0.5(4) + c, so 1 = -2 + c, giving c = 3.\n4) The required line equation is y = -0.5x + 3."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-09.png",
+  "caption": "Negative indices in standard form catch so many students out on paper 1!\nCan you work through this calculation without reaching for your calculator?\nTry it in the comments! Solution pinned below. #OLevelMaths #IGCSEMaths #StandardForm",
+  "solution": "Answer: 7 * 10^9\n\n1. Divide the coefficients: 4.2 / 6 = 0.7.\n2. Apply index laws to divide the powers of 10: 10^7 / 10^(-3) = 10^(7 - (-3)) = 10^10.\n3. Combine the two results: 0.7 * 10^10.\n4. Standard form requires 1 <= A < 10. Write 0.7 as 7 * 10^(-1).\n5. Multiply the powers of 10: 7 * 10^(-1) * 10^10 = 7 * 10^9."
 }
