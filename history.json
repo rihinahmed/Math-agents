@@ -93,5 +93,10 @@
     "date": "2026-12-09",
     "topic": "Standard form",
     "problem": "Calculate (4.2 * 10^7) / (6 * 10^(-3)). Give your answer in standard form."
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Expanding and factorising algebraic expressions",
+    "problem": "Factorise completely: 5x^3 - 45x"
   }
 ]
