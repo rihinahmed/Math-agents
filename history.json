@@ -103,5 +103,10 @@
     "date": "2026-12-11",
     "topic": "Solving linear equations",
     "problem": "Solve the equation: (2x + 1)/3 - (x - 4)/2 = 3"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Quadratic equations (factorising / formula)",
+    "problem": "Solve the equation by factorising: 3x^2 - 10x - 8 = 0"
   }
 ]
