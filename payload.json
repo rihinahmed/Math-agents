@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-12.png",
-  "caption": "Can you solve this quadratic equation without reaching for the formula? Put your factorising skills to the test!\nTry it in the comments! Solution pinned below. #OLevelMaths #IGCSEMaths #Algebra",
-  "solution": "Answer: x = -2/3 or x = 4\n\n1) Find two numbers that multiply to 3 * (-8) = -24 and add to -10. These are -12 and 2.\n2) Rewrite the middle term: 3x^2 - 12x + 2x - 8 = 0\n3) Factorise by grouping: 3x(x - 4) + 2(x - 4) = 0\n4) Factor out the common bracket: (3x + 2)(x - 4) = 0\n5) Set each factor to zero:\n3x + 2 = 0 => x = -2/3\nx - 4 = 0 => x = 4\nSo, x = -2/3 or x = 4."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-13.png",
+  "caption": "Simultaneous equations are a guaranteed mark-scorer in your exams if you eliminate carefully!\nCan you find the values of x and y without making a sign slip?\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #SimultaneousEquations",
+  "solution": "Answer: x = 5, y = -2\n\n1) Multiply the first equation by 3: 9x + 12y = 21.\n2) Multiply the second equation by 4: 8x - 12y = 64.\n3) Add the two equations to eliminate y: 17x = 85, so x = 5.\n4) Substitute x = 5 into the first equation: 3(5) + 4y = 7.\n5) 15 + 4y = 7, so 4y = -8, which gives y = -2.\nFinal answer: x = 5, y = -2"
 }
