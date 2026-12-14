@@ -113,5 +113,10 @@
     "date": "2026-12-13",
     "topic": "Simultaneous equations",
     "problem": "Solve the simultaneous equations:\n3x + 4y = 7\n2x - 3y = 16"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "Indices and surds",
+    "problem": "Simplify fully by rationalising the denominator: (6 + sqrt(3)) / (sqrt(3) - 1). Write your answer in the form a + b*sqrt(3), where a and b are integers or rational numbers."
   }
 ]

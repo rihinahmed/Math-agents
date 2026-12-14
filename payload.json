@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-13.png",
-  "caption": "Simultaneous equations are a guaranteed mark-scorer in your exams if you eliminate carefully!\nCan you find the values of x and y without making a sign slip?\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #SimultaneousEquations",
-  "solution": "Answer: x = 5, y = -2\n\n1) Multiply the first equation by 3: 9x + 12y = 21.\n2) Multiply the second equation by 4: 8x - 12y = 64.\n3) Add the two equations to eliminate y: 17x = 85, so x = 5.\n4) Substitute x = 5 into the first equation: 3(5) + 4y = 7.\n5) 15 + 4y = 7, so 4y = -8, which gives y = -2.\nFinal answer: x = 5, y = -2"
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-14.png",
+  "caption": "Surds can look intimidating, but multiplying by the conjugate makes them easy to tame! Can you simplify this fraction before checking the steps? Try it in the comments! Solution pinned below.\n\n#OLevelMaths #IGCSEMaths #Surds",
+  "solution": "Answer: (9 + 7*sqrt(3)) / 2\n\n1. Multiply numerator and denominator by the conjugate (sqrt(3) + 1):\n[(6 + sqrt(3))(sqrt(3) + 1)] / [(sqrt(3) - 1)(sqrt(3) + 1)].\n2. Expand the denominator: (sqrt(3))^2 - 1^2 = 3 - 1 = 2.\n3. Expand the numerator: 6*sqrt(3) + 6 + (sqrt(3))^2 + sqrt(3) = 6*sqrt(3) + 6 + 3 + sqrt(3) = 9 + 7*sqrt(3).\n4. Combine: (9 + 7*sqrt(3)) / 2, or 9/2 + (7/2)*sqrt(3)."
 }
