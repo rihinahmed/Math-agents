@@ -118,5 +118,10 @@
     "date": "2026-12-14",
     "topic": "Indices and surds",
     "problem": "Simplify fully by rationalising the denominator: (6 + sqrt(3)) / (sqrt(3) - 1). Write your answer in the form a + b*sqrt(3), where a and b are integers or rational numbers."
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Percentages and ratio",
+    "problem": "The ratio of money shared between Alex, Ben, and Carl is 2:3:5. Carl gives 20% of his share to Alex. Find the new ratio of Alex's money to Ben's money to Carl's money in its simplest form."
   }
 ]

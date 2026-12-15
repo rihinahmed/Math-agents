@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-14.png",
-  "caption": "Surds can look intimidating, but multiplying by the conjugate makes them easy to tame! Can you simplify this fraction before checking the steps? Try it in the comments! Solution pinned below.\n\n#OLevelMaths #IGCSEMaths #Surds",
-  "solution": "Answer: (9 + 7*sqrt(3)) / 2\n\n1. Multiply numerator and denominator by the conjugate (sqrt(3) + 1):\n[(6 + sqrt(3))(sqrt(3) + 1)] / [(sqrt(3) - 1)(sqrt(3) + 1)].\n2. Expand the denominator: (sqrt(3))^2 - 1^2 = 3 - 1 = 2.\n3. Expand the numerator: 6*sqrt(3) + 6 + (sqrt(3))^2 + sqrt(3) = 6*sqrt(3) + 6 + 3 + sqrt(3) = 9 + 7*sqrt(3).\n4. Combine: (9 + 7*sqrt(3)) / 2, or 9/2 + (7/2)*sqrt(3)."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-15.png",
+  "caption": "Can you master ratio adjustments with percentages? Give this IGCSE question a go and test your problem-solving skills today!\nTry it in the comments! Solution pinned below.\n#BeyondTheEquation #IGCSEMaths #OLevelMaths",
+  "solution": "Answer: 3:3:4\n\n1. Let the initial shares of Alex, Ben, and Carl be 2x, 3x, and 5x.\n2. Calculate 20% of Carl's share: 0.20 * 5x = 1x.\n3. Carl gives 1x to Alex, leaving Carl with 5x - 1x = 4x.\n4. Alex receives 1x, bringing his total to 2x + 1x = 3x.\n5. Ben's share remains unchanged at 3x.\n6. The new ratio is 3x : 3x : 4x, which simplifies to 3:3:4."
 }
