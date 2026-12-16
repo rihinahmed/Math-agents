@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-15.png",
-  "caption": "Can you master ratio adjustments with percentages? Give this IGCSE question a go and test your problem-solving skills today!\nTry it in the comments! Solution pinned below.\n#BeyondTheEquation #IGCSEMaths #OLevelMaths",
-  "solution": "Answer: 3:3:4\n\n1. Let the initial shares of Alex, Ben, and Carl be 2x, 3x, and 5x.\n2. Calculate 20% of Carl's share: 0.20 * 5x = 1x.\n3. Carl gives 1x to Alex, leaving Carl with 5x - 1x = 4x.\n4. Alex receives 1x, bringing his total to 2x + 1x = 3x.\n5. Ben's share remains unchanged at 3x.\n6. The new ratio is 3x : 3x : 4x, which simplifies to 3:3:4."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-16.png",
+  "caption": "Good morning! Ready to test your non-calculator skills on today's Paper 1 classic?\n\nTry it in the comments! Solution pinned below.\n#IGCSE #OLevel #Maths",
+  "solution": "Answer: 5/6\n\n1. Convert mixed numbers to improper fractions: 2 1/3 = 7/3 and 1 3/4 = 7/4.\n2. Subtract the fractions using a common denominator of 12: 7/3 - 7/4 = 28/12 - 21/12 = 7/12.\n3. Convert the decimal to a fraction: 0.7 = 7/10.\n4. Divide: (7/12) / (7/10) = (7/12) * (10/7).\n5. Simplify by cancelling 7: 10/12 = 5/6."
 }
