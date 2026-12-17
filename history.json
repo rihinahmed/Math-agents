@@ -128,5 +128,10 @@
     "date": "2026-12-16",
     "topic": "Fractions and decimals",
     "problem": "Calculate (2 1/3 - 1 3/4) / 0.7. Give your answer as a fraction in its simplest form."
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Pythagoras' theorem",
+    "problem": "A 13 m ladder leans against a vertical wall. The base of the ladder is 5 m away from the wall on horizontal ground. How far up the wall does the ladder reach?"
   }
 ]
