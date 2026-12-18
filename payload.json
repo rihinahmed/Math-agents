@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-17.png",
-  "caption": "Can you solve this classic Pythagoras' theorem puzzle? Ladder problems are a favourite in O Level and IGCSE exams, so test your skills now!\n\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #PythagorasTheorem",
-  "solution": "Answer: 12 m\n\n1. Let h be the height the ladder reaches up the wall.\n2. The ladder, wall, and ground form a right-angled triangle where the ladder is the hypotenuse (13 m) and the base is 5 m.\n3. By Pythagoras' theorem: h^2 + 5^2 = 13^2.\n4. h^2 + 25 = 169.\n5. h^2 = 169 - 25 = 144.\n6. h = sqrt(144) = 12 m."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-18.png",
+  "caption": "A classic SOH CAH TOA question to test your right-angled triangle skills! Can you determine the sun's angle of elevation?\nTry it in the comments! Solution pinned below.\n#Trigonometry #IGCSEMaths #OLevelMaths",
+  "solution": "Answer: 30.9\u00b0\n\n1) Let the angle of elevation be theta. The flagpole is opposite to theta, and the shadow is adjacent to theta.\n2) Use the tangent ratio: tan(theta) = opposite / adjacent.\n3) tan(theta) = 8.5 / 14.2 = 0.5986...\n4) theta = tan^(-1)(8.5 / 14.2) = 30.902...\n5) Rounded to 1 decimal place, the angle is 30.9\u00b0."
 }

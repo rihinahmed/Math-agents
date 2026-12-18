@@ -133,5 +133,10 @@
     "date": "2026-12-17",
     "topic": "Pythagoras' theorem",
     "problem": "A 13 m ladder leans against a vertical wall. The base of the ladder is 5 m away from the wall on horizontal ground. How far up the wall does the ladder reach?"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Trigonometry in right-angled triangles",
+    "problem": "A vertical flagpole of height 8.5 m casts a shadow of length 14.2 m on level ground. Calculate the angle of elevation of the sun, giving your answer correct to 1 decimal place."
   }
 ]
