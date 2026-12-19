@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-18.png",
-  "caption": "A classic SOH CAH TOA question to test your right-angled triangle skills! Can you determine the sun's angle of elevation?\nTry it in the comments! Solution pinned below.\n#Trigonometry #IGCSEMaths #OLevelMaths",
-  "solution": "Answer: 30.9\u00b0\n\n1) Let the angle of elevation be theta. The flagpole is opposite to theta, and the shadow is adjacent to theta.\n2) Use the tangent ratio: tan(theta) = opposite / adjacent.\n3) tan(theta) = 8.5 / 14.2 = 0.5986...\n4) theta = tan^(-1)(8.5 / 14.2) = 30.902...\n5) Rounded to 1 decimal place, the angle is 30.9\u00b0."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-19.png",
+  "caption": "Non-right-angled triangles don't have to be intimidating!\nHere is a classic Sine Rule question to test your trigonometry skills.\nTry it in the comments! Solution pinned below. #OLevelMaths #IGCSEMaths #Trigonometry",
+  "solution": "Answer: 9.87 cm\n\n1. Identify opposite pairs: side BC = 7 cm is opposite angle A = 40 deg, and side AC is opposite angle B = 65 deg.\n2. Apply the Sine Rule: AC / sin(B) = BC / sin(A).\n3. Substitute the known values: AC / sin(65 deg) = 7 / sin(40 deg).\n4. Rearrange for AC: AC = 7 * sin(65 deg) / sin(40 deg).\n5. Calculate: AC = 7 * 0.9063 / 0.6428 = 9.8698... cm.\n6. Round to 3 significant figures: AC = 9.87 cm."
 }
