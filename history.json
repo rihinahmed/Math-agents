@@ -143,5 +143,10 @@
     "date": "2026-12-19",
     "topic": "Sine and cosine rules",
     "problem": "In triangle ABC, angle A = 40 deg, angle B = 65 deg, and BC = 7 cm. Calculate the length of side AC, giving your answer correct to 3 significant figures."
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Circle theorems",
+    "problem": "Points A, B, and C lie on a circle with centre O. Angle ABC = 52 degrees. Tangents from a point T touch the circle at A and C. Calculate the size of angle ATC."
   }
 ]
