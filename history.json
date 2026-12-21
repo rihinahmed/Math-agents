@@ -148,5 +148,10 @@
     "date": "2026-12-20",
     "topic": "Circle theorems",
     "problem": "Points A, B, and C lie on a circle with centre O. Angle ABC = 52 degrees. Tangents from a point T touch the circle at A and C. Calculate the size of angle ATC."
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Area and volume",
+    "problem": "Two mathematically similar jugs have surface areas of 144 cm^2 and 324 cm^2. If the smaller jug has a volume of 400 cm^3, calculate the volume of the larger jug."
   }
 ]
