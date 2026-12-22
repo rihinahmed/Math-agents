@@ -153,5 +153,10 @@
     "date": "2026-12-21",
     "topic": "Area and volume",
     "problem": "Two mathematically similar jugs have surface areas of 144 cm^2 and 324 cm^2. If the smaller jug has a volume of 400 cm^3, calculate the volume of the larger jug."
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Arithmetic and geometric sequences",
+    "problem": "In an arithmetic sequence, the 3rd term is 14 and the 7th term is 26. In a geometric sequence, the 1st term is 3 and the common ratio is 2. Find the 10th term of the arithmetic sequence and the 5th term of the geometric sequence."
   }
 ]

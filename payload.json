@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-21.png",
-  "caption": "Ready for a classic similarity challenge today?\nRemember: lengths, areas, and volumes scale differently when shapes are similar!\nTry it in the comments! Solution pinned below.\n#IGCSEMaths #OLevelMaths #BeyondTheEquation",
-  "solution": "Answer: 1350 cm^3\n\n1) Find the ratio of the surface areas: 324 / 144 = 9/4.\n2) The linear scale factor k is the square root of the area scale factor: k = sqrt(9/4) = 3/2.\n3) The volume scale factor is k^3 = (3/2)^3 = 27/8.\n4) Multiply the volume of the smaller jug by the volume scale factor: Volume = 400 * (27/8) = 50 * 27 = 1350 cm^3."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-22.png",
+  "caption": "Welcome back to Beyond the Equation! Today we are looking at how numbers grow in arithmetic and geometric sequences. A classic topic for your O Level / IGCSE exams! Try it in the comments! Solution pinned below. #MathsTips #IGCSE #ArithmeticSequences",
+  "solution": "Answer: Arithmetic: 35, Geometric: 48\n\n1. Arithmetic sequence: a + 2d = 14 and a + 6d = 26. Subtracting gives 4d = 12, so d = 3. Substituting, a + 6 = 14, so a = 8. The 10th term is a + 9d = 8 + 9(3) = 35. 2. Geometric sequence: 1st term a = 3, ratio r = 2. The nth term is ar^(n-1). The 5th term is 3 * 2^(5-1) = 3 * 2^4 = 3 * 16 = 48."
 }
