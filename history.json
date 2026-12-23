@@ -158,5 +158,10 @@
     "date": "2026-12-22",
     "topic": "Arithmetic and geometric sequences",
     "problem": "In an arithmetic sequence, the 3rd term is 14 and the 7th term is 26. In a geometric sequence, the 1st term is 3 and the common ratio is 2. Find the 10th term of the arithmetic sequence and the 5th term of the geometric sequence."
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Probability",
+    "problem": "In a class of 30 students, 18 study French, 15 study German, and 5 study neither. A student is chosen at random. Find the probability that the student studies both French and German."
   }
 ]

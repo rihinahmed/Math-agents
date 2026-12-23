@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-22.png",
-  "caption": "Welcome back to Beyond the Equation! Today we are looking at how numbers grow in arithmetic and geometric sequences. A classic topic for your O Level / IGCSE exams! Try it in the comments! Solution pinned below. #MathsTips #IGCSE #ArithmeticSequences",
-  "solution": "Answer: Arithmetic: 35, Geometric: 48\n\n1. Arithmetic sequence: a + 2d = 14 and a + 6d = 26. Subtracting gives 4d = 12, so d = 3. Substituting, a + 6 = 14, so a = 8. The 10th term is a + 9d = 8 + 9(3) = 35. 2. Geometric sequence: 1st term a = 3, ratio r = 2. The nth term is ar^(n-1). The 5th term is 3 * 2^(5-1) = 3 * 2^4 = 3 * 16 = 48."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-23.png",
+  "caption": "Venn diagrams meet probability in today's challenge! Can you figure out how many students overlap in the middle?\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #Probability",
+  "solution": "Answer: 4/15\n\n1) Total studying at least one language: 30 - 5 = 25.\n2) Using the addition rule: n(F or G) = n(F) + n(G) - n(F and G).\n3) 25 = 18 + 15 - n(F and G)\n   25 = 33 - n(F and G)\n   n(F and G) = 33 - 25 = 8.\n4) Probability of picking a student who studies both = 8/30 = 4/15."
 }
