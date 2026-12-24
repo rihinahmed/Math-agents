@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-23.png",
-  "caption": "Venn diagrams meet probability in today's challenge! Can you figure out how many students overlap in the middle?\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #Probability",
-  "solution": "Answer: 4/15\n\n1) Total studying at least one language: 30 - 5 = 25.\n2) Using the addition rule: n(F or G) = n(F) + n(G) - n(F and G).\n3) 25 = 18 + 15 - n(F and G)\n   25 = 33 - n(F and G)\n   n(F and G) = 33 - 25 = 8.\n4) Probability of picking a student who studies both = 8/30 = 4/15."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-24.png",
+  "caption": "Averages can be tricky when group sizes are different! Can you combine these two sets without falling into the common trap?\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #Statistics",
+  "solution": "Answer: 70\n\n1. Find the total marks of the boys: 12 * 64 = 768.\n2. Find the total marks of the girls: 18 * 74 = 1332.\n3. Add the totals to find the grand total: 768 + 1332 = 2100.\n4. Find the total number of students: 12 + 18 = 30.\n5. Divide total marks by total students: 2100 / 30 = 70."
 }

@@ -163,5 +163,10 @@
     "date": "2026-12-23",
     "topic": "Probability",
     "problem": "In a class of 30 students, 18 study French, 15 study German, and 5 study neither. A student is chosen at random. Find the probability that the student studies both French and German."
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Mean, median, mode and averages",
+    "problem": "In a class, the mean test mark of 12 boys is 64 and the mean test mark of 18 girls is 74. Calculate the mean mark for the entire class."
   }
 ]
