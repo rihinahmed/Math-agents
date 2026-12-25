@@ -168,5 +168,10 @@
     "date": "2026-12-24",
     "topic": "Mean, median, mode and averages",
     "problem": "In a class, the mean test mark of 12 boys is 64 and the mean test mark of 18 girls is 74. Calculate the mean mark for the entire class."
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Inequalities",
+    "problem": "Solve the inequality: 5 - 2(3x - 1) >= 19, and hence find the largest integer value of x."
   }
 ]
