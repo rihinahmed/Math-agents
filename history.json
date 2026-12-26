@@ -173,5 +173,10 @@
     "date": "2026-12-25",
     "topic": "Inequalities",
     "problem": "Solve the inequality: 5 - 2(3x - 1) >= 19, and hence find the largest integer value of x."
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Functions and inverse functions",
+    "problem": "Given f(x) = (2x + 5)/3 and g(x) = 4x - 1, find the value of x such that f^(-1)(x) = g(3)."
   }
 ]

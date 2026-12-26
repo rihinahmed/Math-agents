@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-25.png",
-  "caption": "Don't forget the golden rule when dividing by a negative number! Can you find the correct integer value?\nTry it in the comments! Solution pinned below.\n#MathsTips #OLevelMaths #IGCSEMaths",
-  "solution": "Answer: x <= -2; largest integer = -2\n\n1) Expand the brackets: 5 - 6x + 2 >= 19\n2) Simplify the left-hand side: 7 - 6x >= 19\n3) Subtract 7 from both sides: -6x >= 12\n4) Divide by -6 and reverse the inequality sign: x <= -2\n5) The largest integer that satisfies x <= -2 is -2."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-26.png",
+  "caption": "Functions can feel tricky, but inverse functions come with clever shortcuts! Can you solve this one without doing all the extra algebra?\nTry it in the comments! Solution pinned below.\n#maths #olevel #igcse",
+  "solution": "Answer: x = 9\n\n1. Evaluate g(3):\ng(3) = 4(3) - 1 = 11.\n\n2. Find f^(-1)(x):\nLet y = (2x + 5)/3.\n3y = 2x + 5\n2x = 3y - 5\nx = (3y - 5)/2\nSo, f^(-1)(x) = (3x - 5)/2.\n\n3. Solve f^(-1)(x) = g(3):\n(3x - 5)/2 = 11\n3x - 5 = 22\n3x = 27\nx = 9.\n\nShortcut: Since f^(-1)(x) = 11, it follows that x = f(11) = (2(11) + 5)/3 = 27/3 = 9."
 }
