@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-26.png",
-  "caption": "Functions can feel tricky, but inverse functions come with clever shortcuts! Can you solve this one without doing all the extra algebra?\nTry it in the comments! Solution pinned below.\n#maths #olevel #igcse",
-  "solution": "Answer: x = 9\n\n1. Evaluate g(3):\ng(3) = 4(3) - 1 = 11.\n\n2. Find f^(-1)(x):\nLet y = (2x + 5)/3.\n3y = 2x + 5\n2x = 3y - 5\nx = (3y - 5)/2\nSo, f^(-1)(x) = (3x - 5)/2.\n\n3. Solve f^(-1)(x) = g(3):\n(3x - 5)/2 = 11\n3x - 5 = 22\n3x = 27\nx = 9.\n\nShortcut: Since f^(-1)(x) = 11, it follows that x = f(11) = (2(11) + 5)/3 = 27/3 = 9."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-27.png",
+  "caption": "Struggling with coordinate geometry? Master straight line graphs and parallel lines with today's quick practice question!\n\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #BeyondTheEquation",
+  "solution": "Answer: Gradient = -2, Equation: y = -2x + 8\n\n1. Gradient of L1 = (y2 - y1) / (x2 - x1) = (-8 - 4) / (5 - (-1)) = -12 / 6 = -2.\n2. Parallel lines have equal gradients, so line L2 also has gradient m = -2.\n3. Substitute m = -2 and point (3, 2) into y = mx + c:\n2 = -2(3) + c\n2 = -6 + c\nc = 8.\n4. So, the equation of L2 is y = -2x + 8."
 }
