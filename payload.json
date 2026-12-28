@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-27.png",
-  "caption": "Struggling with coordinate geometry? Master straight line graphs and parallel lines with today's quick practice question!\n\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #BeyondTheEquation",
-  "solution": "Answer: Gradient = -2, Equation: y = -2x + 8\n\n1. Gradient of L1 = (y2 - y1) / (x2 - x1) = (-8 - 4) / (5 - (-1)) = -12 / 6 = -2.\n2. Parallel lines have equal gradients, so line L2 also has gradient m = -2.\n3. Substitute m = -2 and point (3, 2) into y = mx + c:\n2 = -2(3) + c\n2 = -6 + c\nc = 8.\n4. So, the equation of L2 is y = -2x + 8."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-28.png",
+  "caption": "Mastering vector geometry is essential for your IGCSE Maths exam! Can you navigate this triangle challenge?\n\nTry it in the comments! Solution pinned below. #Vectors #IGCSEMaths #BeyondTheEquation",
+  "solution": "Answer: 2a + 2b\n\n1) Find vector AB using AB = OB - OA:\nAB = 6b - 3a\n\n2) Since AP : PB = 1 : 2, vector AP is 1/3 of vector AB:\nAP = (1/3)(6b - 3a) = 2b - a\n\n3) Calculate vector OP using OP = OA + AP:\nOP = 3a + (2b - a) = 2a + 2b"
 }
