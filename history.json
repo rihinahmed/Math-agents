@@ -188,5 +188,10 @@
     "date": "2026-12-28",
     "topic": "Vectors",
     "problem": "In triangle OAB, vector OA = 3a and vector OB = 6b. P is a point on AB such that AP : PB = 1 : 2. Express vector OP in terms of a and b in its simplest form."
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Standard form",
+    "problem": "Calculate (5.2 * 10^4) + (3.8 * 10^3). Give your answer in standard form."
   }
 ]

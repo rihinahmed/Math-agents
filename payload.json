@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-28.png",
-  "caption": "Mastering vector geometry is essential for your IGCSE Maths exam! Can you navigate this triangle challenge?\n\nTry it in the comments! Solution pinned below. #Vectors #IGCSEMaths #BeyondTheEquation",
-  "solution": "Answer: 2a + 2b\n\n1) Find vector AB using AB = OB - OA:\nAB = 6b - 3a\n\n2) Since AP : PB = 1 : 2, vector AP is 1/3 of vector AB:\nAP = (1/3)(6b - 3a) = 2b - a\n\n3) Calculate vector OP using OP = OA + AP:\nOP = 3a + (2b - a) = 2a + 2b"
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-29.png",
+  "caption": "Let's brush up on our standard form skills today for your IGCSE exams! Can you solve this addition problem without making a place value mistake?\n\nTry it in the comments! Solution pinned below.\n#StandardForm #IGCSEMaths #BeyondTheEquation",
+  "solution": "Answer: 5.58 * 10^4\n\n1. Convert both numbers to the same power of 10. Let's use 10^4.\n2. 3.8 * 10^3 can be written as 0.38 * 10^4.\n3. Add the coefficients: 5.2 + 0.38 = 5.58.\n4. Combine with the power of 10 to get 5.58 * 10^4."
 }
