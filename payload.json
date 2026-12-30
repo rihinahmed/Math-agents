@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-29.png",
-  "caption": "Let's brush up on our standard form skills today for your IGCSE exams! Can you solve this addition problem without making a place value mistake?\n\nTry it in the comments! Solution pinned below.\n#StandardForm #IGCSEMaths #BeyondTheEquation",
-  "solution": "Answer: 5.58 * 10^4\n\n1. Convert both numbers to the same power of 10. Let's use 10^4.\n2. 3.8 * 10^3 can be written as 0.38 * 10^4.\n3. Add the coefficients: 5.2 + 0.38 = 5.58.\n4. Combine with the power of 10 to get 5.58 * 10^4."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-30.png",
+  "caption": "Algebraic fractions can look scary, but factorising makes them simple!\nCan you break down the numerator and denominator to find the final simplified form?\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #Algebra",
+  "solution": "Answer: (x + 3)/(2x + 1)\n\n1. Factorise the numerator: 2x^2 + 5x - 3 = (2x - 1)(x + 3).\n2. Factorise the denominator using the difference of two squares: 4x^2 - 1 = (2x - 1)(2x + 1).\n3. Cancel the common factor (2x - 1) from numerator and denominator: [(2x - 1)(x + 3)] / [(2x - 1)(2x + 1)] = (x + 3)/(2x + 1)."
 }
