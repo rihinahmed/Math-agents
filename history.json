@@ -198,5 +198,10 @@
     "date": "2026-12-30",
     "topic": "Expanding and factorising algebraic expressions",
     "problem": "Simplify fully: (2x^2 + 5x - 3) / (4x^2 - 1)"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Solving linear equations",
+    "problem": "Solve the equation: 4(3x - 2) - 5(x - 3) = 2(x + 8) + 1"
   }
 ]

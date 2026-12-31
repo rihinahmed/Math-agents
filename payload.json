@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-30.png",
-  "caption": "Algebraic fractions can look scary, but factorising makes them simple!\nCan you break down the numerator and denominator to find the final simplified form?\nTry it in the comments! Solution pinned below.\n#OLevelMaths #IGCSEMaths #Algebra",
-  "solution": "Answer: (x + 3)/(2x + 1)\n\n1. Factorise the numerator: 2x^2 + 5x - 3 = (2x - 1)(x + 3).\n2. Factorise the denominator using the difference of two squares: 4x^2 - 1 = (2x - 1)(2x + 1).\n3. Cancel the common factor (2x - 1) from numerator and denominator: [(2x - 1)(x + 3)] / [(2x - 1)(2x + 1)] = (x + 3)/(2x + 1)."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2026-12-31.png",
+  "caption": "Equations with multiple sets of brackets can get tricky\u2014always watch out for those negative signs!\nCan you expand and collect the terms correctly to solve for x?\nTry it in the comments! Solution pinned below. #OLevelMaths #IGCSEMaths #Algebra",
+  "solution": "Answer: x = 2\n\n1) Expand brackets on the left side: 12x - 8 - 5x + 15 = 7x + 7.\n2) Expand brackets on the right side: 2x + 16 + 1 = 2x + 17.\n3) Equate both sides: 7x + 7 = 2x + 17.\n4) Subtract 2x from both sides: 5x + 7 = 17.\n5) Subtract 7 from both sides: 5x = 10.\n6) Divide by 5: x = 2."
 }
