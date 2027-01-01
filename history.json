@@ -203,5 +203,10 @@
     "date": "2026-12-31",
     "topic": "Solving linear equations",
     "problem": "Solve the equation: 4(3x - 2) - 5(x - 3) = 2(x + 8) + 1"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Quadratic equations (factorising / formula)",
+    "problem": "Solve the equation by factorising: 5x^2 - 13x - 6 = 0"
   }
 ]
