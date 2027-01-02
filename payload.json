@@ -1,5 +1,5 @@
 {
-  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2027-01-01.png",
-  "caption": "Quadratic equations with a leading coefficient greater than 1 pop up all the time in IGCSE exams! Can you split the middle term and factorise this without a calculator?\n\nTry it in the comments! Solution pinned below.\n#IGCSEMaths #OLevelMaths #QuadraticEquations",
-  "solution": "Answer: x = 3 or x = -2/5 (or -0.4)\n\n1) Find two numbers that multiply to (5 * -6) = -30 and add to -13. The numbers are -15 and 2.\n2) Rewrite the middle term: 5x^2 - 15x + 2x - 6 = 0.\n3) Factorise by grouping in pairs: 5x(x - 3) + 2(x - 3) = 0.\n4) Factor out the common bracket: (5x + 2)(x - 3) = 0.\n5) Set each factor equal to zero: 5x + 2 = 0 gives x = -2/5 (-0.4); x - 3 = 0 gives x = 3."
+  "image_url": "https://raw.githubusercontent.com/rihinahmed/Math-agents/main/posters/2027-01-02.png",
+  "caption": "Can you solve where a straight line meets a circle? Non-linear simultaneous equations are an exam favourite!\nGrab your pen, substitute carefully, and find both pairs of values.\nTry it in the comments! Solution pinned below. #IGCSEMaths #OLevelMaths #Algebra",
+  "solution": "Answer: x = 2, y = 5 and x = -5, y = -2\n\n1) Substitute y = x + 3 into the second equation:\nx^2 + (x + 3)^2 = 29\n2) Expand and simplify:\nx^2 + x^2 + 6x + 9 = 29\n2x^2 + 6x - 20 = 0\n3) Divide the equation by 2:\nx^2 + 3x - 10 = 0\n4) Factorise:\n(x + 5)(x - 2) = 0\nSo x = 2 or x = -5.\n5) Substitute back into y = x + 3:\nWhen x = 2, y = 2 + 3 = 5.\nWhen x = -5, y = -5 + 3 = -2.\nSolutions: (x = 2, y = 5) and (x = -5, y = -2)."
 }
